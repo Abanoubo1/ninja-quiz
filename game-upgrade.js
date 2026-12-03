@@ -33,7 +33,7 @@ spin = function () {
     game.wheelSlots = wheelSlotsFor(available.map(team => team.id));
     wheelTurns = 0;
     save();
-    renderDraw();
+    render();
   }
   const slots = game.wheelSlots;
   const index = randomIndex(slots.length);

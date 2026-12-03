@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081438">
+  <title>قوانين اللعب | ضربة نينجا</title>
+  <link rel="stylesheet" href="rules.css?v=event-v2">
+  <script src="rules.js?v=contestants-5" defer></script>
+</head>
+<body>
+  <main class="rules-shell">
+    <header class="rules-header">
+      <div class="rules-brand"><div class="brand"><span class="brand-star">✦</span> ضربة <em>نينجا</em></div><span class="rules-event-name">اجتماع جامعيين وخريجين</span></div>
+      <a class="back-link" href="question-bank.html?from=rules">↩ العودة للمسابقة</a>
+    </header>
+
+    <div class="heading-block">
+      <div class="eyebrow">دليل المتسابقين</div>
+      <h1>إزاي تلعب وتكسب؟</h1>
+      <p>اعرف دورك، إجابتك بتحسب كام نقطة، وإمتى فريقك يفوز.</p>
+    </div>
+
+    <section class="presentation" aria-label="عرض قوانين المسابقة">
+      <div class="presentation-top">
+        <span class="slide-count" id="slide-count">١ / ٨</span>
+        <div class="progress-track" aria-hidden="true"><div class="progress-fill" id="progress-fill"></div></div>
+        <span class="play-status" id="play-status">العرض التلقائي يعمل</span>
+      </div>
+
+      <article class="rule-card" id="rule-card" aria-live="polite" aria-atomic="true">
+        <div class="rule-icon" id="rule-icon" aria-hidden="true">⚔</div>
+        <div class="rule-content">
+          <span class="rule-kicker" id="rule-kicker">القاعدة ١</span>
+          <h2 id="rule-title"></h2>
+          <p id="rule-body"></p>
+          <div class="rule-example" id="rule-example"></div>
+        </div>
+      </article>
+
+      <nav class="rule-controls" aria-label="التحكم في عرض القوانين">
+        <button id="previous" type="button">→ السابقة</button>
+        <button id="toggle-play" type="button" aria-pressed="true">⏸ إيقاف العرض</button>
+        <button id="next" class="gold-button" type="button">التالية ←</button>
+      </nav>
+      <div class="rule-dots" id="rule-dots" aria-label="انتقل إلى قاعدة محددة"></div>
+      <p class="keyboard-hint">يمكنك استخدام سهمَي لوحة المفاتيح للتنقل بين القواعد.</p>
+    </section>
+  </main>
+</body>
+</html>

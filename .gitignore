@@ -1,0 +1,9 @@
+# Generated archives and temporary files
+/output/
+/tmp/
+__pycache__/
+*.py[cod]
+
+# Local project metadata and work notes
+/site-deploy/.openai/
+/tasks/
